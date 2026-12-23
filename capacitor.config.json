@@ -1,0 +1,10 @@
+{
+  "appId": "com.dautruong.mini",
+  "appName": "Đấu Trường Mini",
+  "webDir": "www",
+  "plugins": {
+    "SystemBars": {
+      "hidden": true
+    }
+  }
+}
