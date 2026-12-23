@@ -1,0 +1,18 @@
+TẠO FILE APK BẰNG GITHUB (làm trên máy tính cho dễ)
+
+1. Giải nén file zip.
+2. Vào github.com, tạo tài khoản, bấm New repository, đặt tên (ví dụ dau-truong), bấm Create.
+3. Bấm "uploading an existing file", kéo các file sau vào rồi bấm Commit changes:
+   index.html, three.min.js, three-LICENSE.txt, package.json, capacitor.config.json, icon-512.png
+4. Bấm Add file > Create new file. Ở ô tên gõ đúng:  .github/workflows/build.yml
+   Mở file build.yml trong thư mục đã giải nén, chép toàn bộ nội dung, dán vào, bấm Commit changes.
+5. Mở tab Actions, chờ "Dong goi APK" hiện dấu tích xanh.
+6. Bấm vào lần chạy đó, kéo xuống mục Artifacts, tải DauTruongMini-apk, giải nén được app-debug.apk.
+7. Chép file apk vào điện thoại, mở và cho phép cài ứng dụng từ nguồn này.
+
+Nếu hiện dấu X đỏ: bấm vào, chụp màn hình phần lỗi và gửi lại.
+Cài bản mới bị báo lỗi: gỡ bản cũ rồi cài lại (tiến độ chơi sẽ mất).
+
+LƯU Ý TRƯỚC KHI ĐĂNG CH PLAY
+- File apk này chỉ để cài thử. CH Play cần file .aab đã ký bằng khóa riêng của bạn (làm ở bước sau).
+- Mã ứng dụng com.dautruong.mini trong capacitor.config.json không đổi được sau khi đăng. Muốn đổi thì đổi ngay bây giờ.

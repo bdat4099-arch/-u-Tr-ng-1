@@ -1,0 +1,16 @@
+TÊN ỨNG DỤNG
+Đấu Trường Mini
+
+MÔ TẢ NGẮN
+MOBA 3D 5 đấu 5 với máy: 100 tướng, 200 trang bị, chơi không cần mạng.
+
+MÔ TẢ ĐẦY ĐỦ
+Đấu Trường Mini là game MOBA 3D gọn nhẹ. Bạn cùng đồng đội máy đấu 5 đấu 5 trên bản đồ ba đường.
+
+- 100 tướng thuộc 5 vai trò và 5 hệ
+- 200 trang bị chia 5 bậc
+- Trụ, rừng, Rồng và bản đồ nhỏ
+- Hai mức độ khó
+- Trang phục mua bằng xu kiếm trong game
+- Mỗi trận tối đa 12 phút
+- Không quảng cáo, không nạp tiền
